@@ -1,3 +1,22 @@
+pve-manager (9.2.4+neatech4) trixie; urgency=medium
+
+  * rebase the NVMe/TCP storage editor on current upstream master
+
+ -- Joaquin Varela <joaquinv98@users.noreply.github.com>  Wed, 15 Jul 2026 11:38:00 -0300
+
+pve-manager (9.2.4+neatech3) trixie; urgency=medium
+
+  * rebuild from canonical Git blobs so packaged service entrypoints retain
+    Unix line endings
+
+ -- Joaquin Varela <joaquinv98@users.noreply.github.com>  Wed, 15 Jul 2026 10:36:00 -0300
+
+pve-manager (9.2.4+neatech2) trixie; urgency=medium
+
+  * expose the optional NVMe fast I/O fail policy
+
+ -- Joaquin Varela <joaquinv98@users.noreply.github.com>  Wed, 15 Jul 2026 10:18:00 -0300
+
 pve-manager (9.2.4+neatech1) trixie; urgency=medium
 
   * add the native ZFS over NVMe/TCP storage configuration panel
@@ -9709,4 +9728,3 @@ pve-manager (0.9-1) unstable; urgency=low
   * initial import
 
  -- Proxmox Support Team <support@proxmox.com>  Fri, 23 Nov 2007 13:15:54 +0100
-
