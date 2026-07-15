@@ -1,3 +1,9 @@
+pve-manager (9.2.4+neatech1) trixie; urgency=medium
+
+  * add the native ZFS over NVMe/TCP storage configuration panel
+
+ -- Joaquin Varela <joaquinv98@users.noreply.github.com>  Tue, 14 Jul 2026 23:52:38 -0300
+
 pve-manager (9.2.4) trixie; urgency=medium
 
   * fix #4130: external metric server: keep node status updates flowing when a
